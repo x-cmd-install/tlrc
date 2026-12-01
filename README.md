@@ -38,7 +38,7 @@ Total: **2,288** lines of code across **18** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,096 · **Forks**: 37 · **Open issues**: 34 · **Contributors**: 39
+- **Stars**: 1,095 · **Forks**: 37 · **Open issues**: 34 · **Contributors**: 39
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **2,288** lines of code across **18** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 4 | 0 | 1 | 4 |
-| 90d | 2026-09-01 | 0 | 3 | 4 | 0 | 1 | 5 |
-| last180d | 2026-06-03 | 0 | 8 | 4 | 0 | 1 | 11 |
-| 360d | 2025-12-05 | 2 | 21 | 4 | 3 | 1 | 56 |
-| last720d | 2024-12-10 | 6 | 50 | 4 | 22 | 1 | 142 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 4 | 0 | 1 | 4 |
+| 90d | 2026-09-02 | 0 | 3 | 4 | 0 | 1 | 5 |
+| last180d | 2026-06-04 | 0 | 8 | 4 | 0 | 1 | 11 |
+| 360d | 2025-12-06 | 2 | 21 | 4 | 3 | 1 | 56 |
+| last720d | 2024-12-11 | 6 | 50 | 4 | 22 | 1 | 142 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for tlrc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:20:46Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:48:21Z._
