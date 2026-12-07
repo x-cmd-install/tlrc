@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: tlrc
+  visiblename: tlrc
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Official tldr client written in Rust
 - repo: aerynos
   srcname: tlrc
   visiblename: tlrc
@@ -73,13 +80,6 @@
   origversion: null
   status: newest
   summary: Official tldr client written in Rust
-- repo: homebrew
-  srcname: tlrc
-  visiblename: tlrc
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Official tldr client written in Rust
 - repo: macports
   srcname: net/tlrc
   binname: tlrc
@@ -139,6 +139,17 @@
   licenses:
     - MIT
 - repo: nix_stable_26_05
+  srcname: tlrc
+  visiblename: tlrc
+  version: 1.13.1
+  origversion: null
+  status: newest
+  summary: Official tldr client written in Rust
+  maintainers:
+    - nix@lnps.me
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
   srcname: tlrc
   visiblename: tlrc
   version: 1.13.1
