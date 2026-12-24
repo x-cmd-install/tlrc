@@ -38,7 +38,7 @@ Total: **2,288** lines of code across **18** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,109 · **Forks**: 37 · **Open issues**: 34 · **Contributors**: 39
+- **Stars**: 1,112 · **Forks**: 37 · **Open issues**: 34 · **Contributors**: 39
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **2,288** lines of code across **18** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 4 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 0 | 2 | 5 | 0 | 1 | 4 |
-| last180d | 2026-06-26 | 0 | 7 | 5 | 0 | 1 | 10 |
-| 360d | 2025-12-28 | 2 | 21 | 5 | 3 | 1 | 55 |
-| last720d | 2025-01-02 | 6 | 45 | 5 | 22 | 1 | 134 |
+| 30d | 2026-11-24 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 4 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 0 | 2 | 5 | 0 | 1 | 4 |
+| last180d | 2026-06-27 | 0 | 7 | 5 | 0 | 1 | 10 |
+| 360d | 2025-12-29 | 2 | 21 | 5 | 3 | 1 | 55 |
+| last720d | 2025-01-03 | 6 | 45 | 5 | 22 | 1 | 134 |
 
 ## Release assets
 
@@ -72,6 +72,17 @@ Total: **2,288** lines of code across **18** files in the top 5 languages.
 | [tlrc-v1.13.1-x86_64-unknown-linux-musl.deb](https://github.com/tldr-pages/tlrc/releases/download/v1.13.1/tlrc-v1.13.1-x86_64-unknown-linux-musl.deb) | 1.2 MiB | `native/linux/x64/musl` |
 | [tlrc-v1.13.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/tldr-pages/tlrc/releases/download/v1.13.1/tlrc-v1.13.1-x86_64-unknown-linux-musl.tar.gz) | 1.5 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **27** distros on [repology.org](https://repology.org/project/tlrc). **19** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `1.13.1` | ✅ latest |
+| Void | `1.13.1` | ✅ latest |
+| openSUSE Tumbleweed | `1.13.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for tlrc lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tlrc` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +92,4 @@ Install metadata for tlrc lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:01:39Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:15:23Z._
